@@ -1,7 +1,18 @@
 [project]
-name = "assignment-2"
+name = "cognitive-routing-rag"
 version = "0.1.0"
-description = "Add your description here"
+description = "Persona routing with embeddings, a LangGraph post-generation workflow, and multi-bot combat orchestration"
 readme = "README.md"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "langchain",
+    "langchain-community",
+    "langchain-huggingface",
+    "chromadb",
+    "sentence-transformers",
+    "pytest",
+    "langgraph",
+    "langchain-core",
+    "langchain-groq",
+    "pydantic",
+]
